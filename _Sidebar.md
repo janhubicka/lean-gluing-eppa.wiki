@@ -9,6 +9,7 @@
 *   [Auxiliary lemma index](Auxiliary-lemmas)
 *   [Adversarial referee audit](Adversarial-referee-record)
 *   [Development and audit](Development-and-audit)
+*   [Audit tracker](Audit-tracker)
 *   [Publishing instructions](Publishing)
 
 ***
